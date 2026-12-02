@@ -1334,7 +1334,7 @@ clinical_taxa_heatmap <- ggplot(
                      "")
     ),
     size = 3,
-    color = "#4D4D4D"
+    color = "black"
   ) +
   scale_fill_gradientn(
     colours = c(
@@ -1360,14 +1360,15 @@ clinical_taxa_heatmap <- ggplot(
   ) +
   theme_minimal(base_size = 13) +
   theme(
+    text = element_text(color = "black"),
     panel.grid = element_blank(),
-    axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1, color = "#4D4D4D"),
-    axis.text.y = element_text(color = "#4D4D4D"),
-    axis.title = element_text(face = "bold", color = "#4D4D4D"),
+    axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1, color = "black"),
+    axis.text.y = element_text(color = "black"),
+    axis.title = element_text(face = "bold", color = "black"),
     plot.title = element_text(face = "bold", size = 15, color = "black"),
-    plot.subtitle = element_text(size = 12, color = "#6B7280"),
-    legend.title = element_text(face = "bold", color = "#4D4D4D"),
-    legend.text = element_text(color = "#4D4D4D")
+    plot.subtitle = element_text(size = 12, color = "black"),
+    legend.title = element_text(face = "bold", color = "black"),
+    legend.text = element_text(color = "black")
   )
 
 clinical_taxa_heatmap
